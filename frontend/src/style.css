@@ -1,0 +1,30 @@
+:root {
+  font-family: "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+  --bg-color: #f6f9ff;
+  --card-bg: #ffffff;
+  --panel-bg: #eef4ff;
+  --border-color: #dce8ff;
+  color: #334155;
+  background: var(--bg-color);
+}
+
+:root[data-theme="cream"] {
+  --bg-color: #fffaf3;
+  --card-bg: #fffdf8;
+  --panel-bg: #fff3df;
+  --border-color: #f2dfc3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #334155;
+  background: var(--bg-color);
+}
+
+#app {
+  min-height: 100vh;
+}
